@@ -100,7 +100,7 @@ class Orchestrator:
             if step in done and step not in compensated:
                 await self._compensate_step(saga_id, step, saga)
         async with self._pool.acquire() as conn:
-            await conn.execute("UPDATE sagas SET state='compensated' WHERE id=$1 AND state<>'completed'", saga_id)
+            await conn.execute("UPDATE sagas SET state='compensated' WHERE id=$1 AND state<>'completed'", saga_id)  # noqa: E501
 
     async def _compensate_step(self, saga_id, step, saga) -> None:
         async with self._pool.acquire() as conn:
@@ -115,7 +115,7 @@ class Orchestrator:
                                        saga["amount_cents"], (await self._account(saga_id)))
                 elif step == "inventory":
                     await conn.execute(
-                        "UPDATE inventory SET available = available + $1, reserved = reserved - $1 WHERE sku=$2",
+                        "UPDATE inventory SET available = available + $1, reserved = reserved - $1 WHERE sku=$2",  # noqa: E501
                         saga["qty"], saga["sku"])
 
     async def _account(self, saga_id) -> str:
