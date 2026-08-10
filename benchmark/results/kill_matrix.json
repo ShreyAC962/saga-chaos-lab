@@ -1,0 +1,72 @@
+[
+  {
+    "crash_step": "none",
+    "crash_phase": "none",
+    "worker_crashed": false,
+    "recovered_to": "completed",
+    "invariants_ok": true,
+    "balance": 995000,
+    "reserved": 3,
+    "inflight": 0
+  },
+  {
+    "crash_step": "payment",
+    "crash_phase": "before_commit",
+    "worker_crashed": true,
+    "recovered_to": "compensated",
+    "invariants_ok": true,
+    "balance": 1000000,
+    "reserved": 0,
+    "inflight": 0
+  },
+  {
+    "crash_step": "payment",
+    "crash_phase": "after_commit",
+    "worker_crashed": true,
+    "recovered_to": "compensated",
+    "invariants_ok": true,
+    "balance": 1000000,
+    "reserved": 0,
+    "inflight": 0
+  },
+  {
+    "crash_step": "inventory",
+    "crash_phase": "before_commit",
+    "worker_crashed": true,
+    "recovered_to": "compensated",
+    "invariants_ok": true,
+    "balance": 1000000,
+    "reserved": 0,
+    "inflight": 0
+  },
+  {
+    "crash_step": "inventory",
+    "crash_phase": "after_commit",
+    "worker_crashed": true,
+    "recovered_to": "compensated",
+    "invariants_ok": true,
+    "balance": 1000000,
+    "reserved": 0,
+    "inflight": 0
+  },
+  {
+    "crash_step": "confirm",
+    "crash_phase": "before_commit",
+    "worker_crashed": true,
+    "recovered_to": "compensated",
+    "invariants_ok": true,
+    "balance": 1000000,
+    "reserved": 0,
+    "inflight": 0
+  },
+  {
+    "crash_step": "confirm",
+    "crash_phase": "after_commit",
+    "worker_crashed": true,
+    "recovered_to": "completed",
+    "invariants_ok": true,
+    "balance": 995000,
+    "reserved": 3,
+    "inflight": 0
+  }
+]
